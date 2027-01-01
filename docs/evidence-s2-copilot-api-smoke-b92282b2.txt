@@ -1,0 +1,13 @@
+HEAD: b92282b284395e4924c1deb63b79b8ddb876d709
+BRANCH: s2/release-case-enterprise-ai-suite
+PYTHON: Python 3.15.3
+
+$ python3 -m pytest -q tests/test_copilot_api.py
+..........                                                               [100%]
+=============================== warnings summary ===============================
+apps/enterprise_copilot/backend/config.py:18
+  /Users/mainguyenbinhtan/Downloads/Project/checkouts/enterprise-ai-suite/apps/enterprise_copilot/backend/config.py:18: PydanticDeprecatedSince20: Support for class-based `config` is deprecated, use ConfigDict instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.14/migration/
+    class Settings(BaseSettings):
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+10 passed, 1 warning in 0.65s
