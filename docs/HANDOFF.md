@@ -5,6 +5,8 @@
 - Scope: cross-product event-contract case and evidence boundary.
 - Existing reports and README claims are not reused as pass evidence.
 - No broker, ERP, cloud deployment, paid API, or merge was used.
+- Local baseline: `python3 -m pytest -q tests` -> **32 passed, 1 warning**
+  in 1.82s. The warning is an existing Pydantic v2 `Config` deprecation.
 - Next action: identify the shared event schemas and two consumer mutation
   paths, then add local duplicate/out-of-order/outage tests and record exact
   versions and raw output.
